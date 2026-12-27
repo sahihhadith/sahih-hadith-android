@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SahihHadith" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/on_tertiary_container</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_alt</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="textAppearanceBodyLarge">@style/Text.Sahih.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/Text.Sahih.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/Text.Sahih.BodySmall</item>
+        <item name="textAppearanceTitleLarge">@style/Text.Sahih.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/Text.Sahih.TitleMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/Text.Sahih.HeadlineSmall</item>
+        <item name="textAppearanceLabelLarge">@style/Text.Sahih.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/Text.Sahih.LabelMedium</item>
+    </style>
+</resources>

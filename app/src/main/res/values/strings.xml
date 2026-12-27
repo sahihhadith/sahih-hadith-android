@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">صَحِيحُ الْحَدِيثِ</string>
+
+    <string name="tab_browse">الأحاديث</string>
+    <string name="tab_read">المقروءة</string>
+    <string name="tab_fav">المفضلة</string>
+    <string name="tab_progress">التقدّم</string>
+
+    <string name="search_hint">دوّر في المتن أو المعنى</string>
+    <string name="search">بحث</string>
+    <string name="settings">الإعدادات</string>
+
+    <string name="done_tick">خلصته</string>
+    <string name="done_label">مقروء</string>
+    <string name="undo">استرجاع</string>
+    <string name="add_fav">ضيف للمفضلة</string>
+    <string name="remove_fav">شيل من المفضلة</string>
+    <string name="copy">نسخ</string>
+    <string name="share_image">مشاركة صورة</string>
+    <string name="share">مشاركة</string>
+
+    <string name="chain">السند</string>
+    <string name="meaning_title">المعنى المبسط</string>
+    <string name="meaning_note">إعادة صياغة بالعامية من نص الحديث نفسه، مش شرح عالم ولا حكم شرعي</string>
+    <string name="reference_title">التخريج</string>
+    <string name="reading_hint">دوس على أي كارت تفتح السند والمعنى</string>
+
+    <string name="today">النهارده</string>
+    <string name="today_count">خلصت النهارده %1$s</string>
+    <string name="overall">المجموع</string>
+    <string name="read_of_total">خلصت %1$s من %2$s</string>
+    <string name="remaining">فاضل %1$s</string>
+    <string name="last_days">آخر الأيام</string>
+    <string name="no_days">لسه مفيش أيام متسجلة</string>
+    <string name="day_row">%1$s — %2$s</string>
+
+    <string name="empty_no_data">البيانات لسه بتتحمل من النت. وصّل الجهاز بالإنترنت وجرّب تاني.</string>
+    <string name="empty_browse">مفيش أحاديث في القسم ده</string>
+    <string name="empty_read">لسه مخلصتش حاجة. علّم «خلصته» على أي حديث وهيوصل هنا.</string>
+    <string name="empty_fav">مفيش مفضلة لسه. دوس على النجمة في أي حديث.</string>
+    <string name="empty_search">مفيش نتايج للبحث ده</string>
+    <string name="loading">بيتجهّز…</string>
+    <string name="loading_note">أول مرة بس، بيحفظ الأحاديث على الجهاز</string>
+
+    <string name="all_books">الكل</string>
+    <string name="hadith_number">حديث %1$s</string>
+
+    <string name="night_mode">الوضع الليلي</string>
+    <string name="night_auto">حسب النظام</string>
+    <string name="night_light">فاتح</string>
+    <string name="night_dark">ليلي</string>
+    <string name="font_size">حجم خط المتن</string>
+    <string name="font_preview">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</string>
+    <string name="about">عن التطبيق</string>
+    <string name="about_text">صَحِيحُ الْحَدِيثِ — قارئ أحاديث صحيحة، شغال أوفلاين على الجهاز. البيانات: %1$s حديث من ستة كتب. المعاني المبسطة إعادة صياغة بالعامية، مش شرح معتمد. الشروح والأحكام مسؤولية أهل العلم.</string>
+    <string name="version_line">نسخة التطبيق %1$s — نسخة البيانات %2$s</string>
+    <string name="update_data">تحديث بيانات الأحاديث</string>
+    <string name="update_app">تحديث التطبيق</string>
+    <string name="checking">بيتحقق…</string>
+    <string name="no_update">مفيش تحديث، إنت على آخر نسخة</string>
+    <string name="update_ok">تم تحديث البيانات</string>
+    <string name="update_failed">مش قادر يوصل للسيرفر، جرّب تاني بعدين</string>
+    <string name="update_found">فيه تحديث جديد</string>
+    <string name="update_banner">فيه تحديث للتطبيق (%1$s)</string>
+    <string name="download">تحميل</string>
+    <string name="downloading">بيحمّل…</string>
+    <string name="install_blocked">فعّل «تثبيت تطبيقات من مصدر غير معروف» للتطبيق ده عشان تكمّل التحديث</string>
+    <string name="copied">اتنسخ</string>
+    <string name="share_failed">مش قادر يعمل الصورة</string>
+    <string name="marked_read">اتنقل للمقروءة</string>
+    <string name="unmarked_read">رجّعناه للأحاديث</string>
+    <string name="results">%1$s نتيجة</string>
+</resources>
