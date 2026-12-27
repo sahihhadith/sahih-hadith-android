@@ -129,6 +129,9 @@ class BrowseFragment : Fragment(R.layout.fragment_browse), Refreshable {
     }
 
     private fun renderHeader(read: Int, total: Int, shown: Int) {
+        // with no data yet, a "0 of 0" progress line reads as broken - hide it until there is something
+        progressText?.visibility = if (total == 0) View.GONE else View.VISIBLE
+        progressBar?.visibility = if (total == 0) View.GONE else View.VISIBLE
         progressText?.text = getString(R.string.read_of_total, Arabic.digits(read), Arabic.digits(total))
         progressBar?.max = total
         progressBar?.setProgressCompat(read, true)
