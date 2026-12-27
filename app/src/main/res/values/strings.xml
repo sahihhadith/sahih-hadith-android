@@ -59,16 +59,10 @@
     <string name="about_text">صَحِيحُ الْحَدِيثِ — قارئ أحاديث صحيحة، شغال أوفلاين على الجهاز. البيانات: %1$s حديث من ستة كتب. المعاني المبسطة إعادة صياغة بالعامية، مش شرح معتمد. الشروح والأحكام مسؤولية أهل العلم.</string>
     <string name="version_line">نسخة التطبيق %1$s — نسخة البيانات %2$s</string>
     <string name="update_data">تحديث بيانات الأحاديث</string>
-    <string name="update_app">تحديث التطبيق</string>
     <string name="checking">بيتحقق…</string>
     <string name="no_update">مفيش تحديث، إنت على آخر نسخة</string>
     <string name="update_ok">تم تحديث البيانات</string>
     <string name="update_failed">مش قادر يوصل للسيرفر، جرّب تاني بعدين</string>
-    <string name="update_found">فيه تحديث جديد</string>
-    <string name="update_banner">فيه تحديث للتطبيق (%1$s)</string>
-    <string name="download">تحميل</string>
-    <string name="downloading">بيحمّل…</string>
-    <string name="install_blocked">فعّل «تثبيت تطبيقات من مصدر غير معروف» للتطبيق ده عشان تكمّل التحديث</string>
     <string name="copied">اتنسخ</string>
     <string name="share_failed">مش قادر يعمل الصورة</string>
     <string name="marked_read">اتنقل للمقروءة</string>

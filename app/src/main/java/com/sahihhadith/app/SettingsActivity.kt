@@ -108,12 +108,5 @@ class SettingsActivity : AppCompatActivity() {
             }
         }
 
-        findViewById<MaterialButton>(R.id.btn_update_app).setOnClickListener {
-            status.setText(R.string.checking)
-            Updater.checkApk(this, true) { version ->
-                status.setText(getString(R.string.update_found) + " " + version)
-                Updater.downloadAndInstall(this)
-            }
-        }
     }
 }

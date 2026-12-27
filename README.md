@@ -70,6 +70,13 @@ The published build carries no dataset. On a fresh install the app:
 If the download fails the app stays usable: it says so and the button can be retried. Nothing is
 written unless the checksum matches.
 
+### No self-updater
+
+The app does not download or install its own updates, and does not request the
+`REQUEST_INSTALL_PACKAGES` permission that would allow it: F-Droid's inclusion policy forbids
+self-updating apps. App updates arrive through F-Droid; only *content* is updated in-app, from the
+API, with a checksum.
+
 ### F-Droid build
 
 The repository builds as published, with no dataset and no build flags or flavours:

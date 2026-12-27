@@ -96,11 +96,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         loadDatabase()
-        try {
-            Updater.checkApk(this, false) { version -> promptUpdate(version) }
-        } catch (t: Throwable) {
-            Log.e(TAG, "update check", t)
-        }
         Handler(Looper.getMainLooper()).postDelayed({ checkContent() }, 4000)
     }
 
@@ -222,18 +217,6 @@ class MainActivity : AppCompatActivity() {
 
     fun onDataChanged() {
         fragments.forEach { (it as? Refreshable)?.onShown() }
-    }
-
-    fun promptUpdate(versionName: String) {
-        try {
-            Snackbar.make(
-                findViewById(R.id.container),
-                getString(R.string.update_banner, versionName),
-                Snackbar.LENGTH_LONG
-            ).setAction(R.string.download) { Updater.downloadAndInstall(this) }.show()
-        } catch (t: Throwable) {
-            Log.e(TAG, "update prompt", t)
-        }
     }
 
     override fun onResume() {
