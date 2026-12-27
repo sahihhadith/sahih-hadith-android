@@ -14,8 +14,8 @@ android {
         applicationId = "com.sahihhadith.app"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1003
-        versionName = "2.0.3"
+        versionCode = 1004
+        versionName = "2.0.4"
         vectorDrawables.useSupportLibrary = true
     }
 

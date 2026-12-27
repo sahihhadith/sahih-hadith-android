@@ -18,6 +18,7 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
+import org.junit.Assume
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -30,6 +31,10 @@ class ContentTest {
     @org.junit.Before
     fun freshDatabase() {
         Db.resetForTests(androidx.test.core.app.ApplicationProvider.getApplicationContext())
+        Assume.assumeTrue(
+            "this build carries no bundled dataset",
+            TestSupport.hasBundledData(androidx.test.core.app.ApplicationProvider.getApplicationContext())
+        )
     }
 
 

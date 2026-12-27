@@ -19,6 +19,7 @@ import androidx.test.core.app.ApplicationProvider
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
+import org.junit.Assume
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
@@ -67,6 +68,7 @@ class StartupTest {
     @Test
     fun seedsAndSearches() {
         val ctx = ApplicationProvider.getApplicationContext<Context>()
+        Assume.assumeTrue("this build carries no bundled dataset", TestSupport.hasBundledData(ctx))
         val db = Db.get(ctx)
         assertEquals(8377, db.totalCount())
         assertEquals(5, db.unreadPage(null, 0, 5).size)

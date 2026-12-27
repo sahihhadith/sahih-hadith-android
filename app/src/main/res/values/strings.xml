@@ -36,6 +36,9 @@
     <string name="day_row">%1$s — %2$s</string>
 
     <string name="empty_no_data">البيانات لسه بتتحمل من النت. وصّل الجهاز بالإنترنت وجرّب تاني.</string>
+    <string name="fetch_now">حمّل البيانات</string>
+    <string name="fetch_failed">مش قادر ينزّل البيانات. اتأكد من الإنترنت وجرّب تاني.</string>
+    <string name="fetching">بينزّل البيانات…</string>
     <string name="empty_browse">مفيش أحاديث في القسم ده</string>
     <string name="empty_read">لسه مخلصتش حاجة. علّم «خلصته» على أي حديث وهيوصل هنا.</string>
     <string name="empty_fav">مفيش مفضلة لسه. دوس على النجمة في أي حديث.</string>

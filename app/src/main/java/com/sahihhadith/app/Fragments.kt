@@ -32,6 +32,8 @@ class BrowseFragment : Fragment(R.layout.fragment_browse), Refreshable {
 
     private var adapter: HadithAdapter? = null
     private var emptyView: TextView? = null
+    private var emptyBlock: View? = null
+    private var fetchButton: com.google.android.material.button.MaterialButton? = null
     private var progressText: TextView? = null
     private var progressBar: LinearProgressIndicator? = null
     private var chipGroup: ChipGroup? = null
@@ -48,6 +50,9 @@ class BrowseFragment : Fragment(R.layout.fragment_browse), Refreshable {
         val a = HadithAdapter(HadithAdapter.MODE_BROWSE, ::open, ::onTick, ::onFav)
         adapter = a
         emptyView = view.findViewById(R.id.empty)
+        emptyBlock = view.findViewById(R.id.empty_block)
+        fetchButton = view.findViewById(R.id.btn_fetch)
+        fetchButton?.setOnClickListener { fetchNow() }
         progressText = view.findViewById(R.id.progress_text)
         progressBar = view.findViewById(R.id.progress_bar)
         chipGroup = view.findViewById(R.id.chips)
@@ -127,9 +132,34 @@ class BrowseFragment : Fragment(R.layout.fragment_browse), Refreshable {
         progressText?.text = getString(R.string.read_of_total, Arabic.digits(read), Arabic.digits(total))
         progressBar?.max = total
         progressBar?.setProgressCompat(read, true)
-        emptyView?.let { view ->
-            view.setText(if (total == 0) R.string.empty_no_data else R.string.empty_browse)
-            view.visibility = if (shown == 0) View.VISIBLE else View.GONE
+        emptyView?.setText(if (total == 0) R.string.empty_no_data else R.string.empty_browse)
+        emptyBlock?.visibility = if (shown == 0) View.VISIBLE else View.GONE
+        fetchButton?.visibility = if (total == 0) View.VISIBLE else View.GONE
+    }
+
+    /** Fresh install with no bundled data: let the user pull the dataset on demand. */
+    private fun fetchNow() {
+        val ctx = context ?: return
+        val button = fetchButton ?: return
+        button.isEnabled = false
+        button.setText(R.string.fetching)
+        try {
+            ApiUpdater.check(ctx, true) { result ->
+                if (!isAdded) return@check
+                button.isEnabled = true
+                button.setText(R.string.fetch_now)
+                if (result.status == "applied") {
+                    loadPage(true)
+                } else {
+                    try {
+                        Snackbar.make(requireView(), R.string.fetch_failed, Snackbar.LENGTH_LONG).show()
+                    } catch (t: Throwable) {
+                    }
+                }
+            }
+        } catch (t: Throwable) {
+            button.isEnabled = true
+            button.setText(R.string.fetch_now)
         }
     }
 

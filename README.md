@@ -57,6 +57,36 @@ and renders screenshots of each screen through `@GraphicsMode(NATIVE)`.
 The hadith dataset is **not** in this repository: it is licensed separately by the project owner.
 See [data/README.md](data/README.md) for the API, the checksum contract and the offline behaviour.
 
+### First run with no bundled data
+
+The published build carries no dataset. On a fresh install the app:
+
+1. opens immediately with an empty list and the message "البيانات لسه بتتحمل من النت";
+2. offers a "حمّل البيانات" button, and also starts an automatic check four seconds after the first
+   screen (throttled to once every six hours, but never throttled while the database is empty);
+3. downloads the dataset from the API, verifies the sha256 checksum from the manifest, and stores it;
+4. shows the hadiths, then works offline from then on.
+
+If the download fails the app stays usable: it says so and the button can be retried. Nothing is
+written unless the checksum matches.
+
+### F-Droid build
+
+The repository builds as published, with no dataset and no build flags or flavours:
+
+```bash
+./gradlew assembleRelease
+```
+
+- `applicationId`: `com.sahihhadith.app`
+- `versionCode`: `1004`
+- `versionName`: `2.0.4`
+- no NDK, no native code, no prebuilt binaries
+- dependencies are AndroidX and Material only (Apache 2.0)
+
+`./gradlew testDebugUnitTest` passes in this configuration too: the tests that need the bundled
+dataset skip themselves with an explanatory message, and a dedicated test covers the empty first run.
+
 ## Licence
 
 Copyright (C) 2026 Ziad Khaled.

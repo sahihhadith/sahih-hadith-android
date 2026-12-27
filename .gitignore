@@ -1,0 +1,14 @@
+# build output
+build/
+app/build/
+.gradle/
+.kotlin/
+*.iml
+.idea/
+captures/
+
+# machine-specific
+local.properties
+
+# the hadith dataset is licensed separately and must never be committed here
+app/src/main/assets/hadith-dataset-v1.json

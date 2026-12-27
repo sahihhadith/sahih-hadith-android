@@ -67,16 +67,34 @@
             android:paddingBottom="16dp"
             android:scrollbars="none" />
 
-        <TextView
-            android:id="@+id/empty"
-            style="@style/Text.Sahih.BodyMedium"
+        <LinearLayout
+            android:id="@+id/empty_block"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:gravity="center"
-            android:padding="32dp"
-            android:text="@string/empty_browse"
-            android:textColor="@color/text_secondary"
-            android:visibility="gone" />
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/empty"
+                style="@style/Text.Sahih.BodyMedium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.4"
+                android:text="@string/empty_browse"
+                android:textColor="@color/text_secondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_fetch"
+                style="@style/Widget.Sahih.Button.Filled"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/fetch_now"
+                android:visibility="gone" />
+        </LinearLayout>
     </FrameLayout>
 </LinearLayout>

@@ -87,13 +87,15 @@ class ScreenshotTest {
         shot(activity, "03-read-empty")
 
         val db = Db.get(ctx)
-        val first = db.unreadPage(null, 0, 1).first()
-        val detail = Robolectric.buildActivity(
-            DetailActivity::class.java,
-            DetailActivity.intent(ctx, first.serial)
-        ).setup()
-        settle(detail.get(), 2500)
-        shot(detail.get(), "04-detail")
+        val first = db.unreadPage(null, 0, 1).firstOrNull()
+        if (first != null) {
+            val detail = Robolectric.buildActivity(
+                DetailActivity::class.java,
+                DetailActivity.intent(ctx, first.serial)
+            ).setup()
+            settle(detail.get(), 2500)
+            shot(detail.get(), "04-detail")
+        }
 
         val settings = Robolectric.buildActivity(SettingsActivity::class.java).setup()
         settle(settings.get(), 1500)

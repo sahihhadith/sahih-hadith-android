@@ -63,7 +63,10 @@ object ApiUpdater {
     }
 
     private fun run(ctx: Context, force: Boolean): Result {
-        if (!force && System.currentTimeMillis() - Prefs.lastCheck(ctx) < CHECK_INTERVAL_MS) {
+        val db0 = Db.get(ctx)
+        val empty = db0.totalCount() == 0
+        // with no data at all there is nothing to lose: never let the throttle delay the first fetch
+        if (!force && !empty && System.currentTimeMillis() - Prefs.lastCheck(ctx) < CHECK_INTERVAL_MS) {
             return Result("none")
         }
         val manifest = JSONObject(read(BASE + "/manifest.json"))
